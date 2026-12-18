@@ -37,5 +37,3 @@ These are patterns in the data, not proven causes.
 - `Churn-Queries.sql`: 6 SQL queries
 - `Churn-Dashboard.pbix`: Power BI dashboard
 
-## How this was made
-I used an AI assistant (Claude) to prepare the cleaned data, Excel summary, insights and SQL queries, and to guide me in Power BI. I ran the queries in DB Browser for SQLite and built the dashboard.
